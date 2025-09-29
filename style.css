@@ -19,11 +19,32 @@ nav{
   display: flex;
   gap: 25px;
 }
-.rightSide a{
+.rightSide div{
   text-decoration: none;
   color: white;
   font-size: 14px;
   font-weight: 500;
+}
+.dropdowncontainer{
+  background-color: rgb(33, 38, 86);
+  border: none;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.dropdown{
+  max-width: 78px;
+  background-color: transparent;
+  border: none;
+  color: white;
+}
+.dropdown option{
+  max-width: 78px;
+  background-color: rgb(33, 38, 86);
+  border: none;
+  border-color: rgb(33, 38, 86);
+  color: white;
 }
 .logo{
   width: 150px;
@@ -44,6 +65,7 @@ nav{
   font-size: 15px;
   color: orange;
 }
+
 .idm h1{
   color: white;
   font-size: 70px;
@@ -87,6 +109,7 @@ margin-top: 20px;
   text-align: center;
   justify-content: center;
   margin-top: 20px;
+  margin-bottom: 35px;
 
 }
 .btn{
@@ -147,6 +170,13 @@ div{
   display: flex;
   flex-direction: column;
   gap: 35px;
+}
+.item2 button{
+  background-color: #000038;
+  color: #ffffff;
+  padding: 15px 10px;
+  border-radius: 20px;
+  cursor: pointer;
 }
 .item1 h2{
   font-size: 34px;
